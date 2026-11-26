@@ -5,7 +5,8 @@
 
     <application
         android:allowBackup="true"
-        android:label="Kyndred Local"
+        android:icon="@mipmap/ic_launcher"
+        android:label="AI"
         android:supportsRtl="true"
         android:theme="@android:style/Theme.NoTitleBar.Fullscreen"
         android:usesCleartextTraffic="true">
